@@ -26,7 +26,8 @@ The code is private. The case study shows the design with evidence.
 **[LiveBridge](https://github.com/getLiveBridge/LiveBridge)** · Swift · TypeScript · [getlivebridge.com](https://getlivebridge.com)
 Talk to an open Claude Code session by voice. GPT-Live talks with you, answers what it can from the
 conversation, and gives the real work to Claude Code as a short brief. You can cut in while it
-speaks, and you don't pay for silence. A macOS menu bar app plus a small Claude Code mod, no API key.
+speaks. After 20 seconds of quiet the line closes, and it opens again when you speak. A macOS menu
+bar app plus a small Claude Code mod, no API key.
 `brew install --cask getlivebridge/tap/livebridge`
 
 **[genokeeper](https://github.com/genokeeper/genokeeper)** · Python · Docker · [HG002 demo](https://genokeeper.github.io/genokeeper/)
