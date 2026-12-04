@@ -1,17 +1,17 @@
 # Mikhail Nezhinsky
 
-**CTO at [Drama Buddy](https://dramabuddy.de). I move engineering teams to development with coding
+**CTO at [Drama Buddy](https://dramabuddy.de). I move engineering teams to development with AI coding
 agents, and I build the tools I need to run many agents at the same time.**
 
-Valencia, Spain · [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky)
+Valencia, Spain · Open to Remote · EU · Israel · [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky)
 
 ## What I'm looking for
 
-Two kinds of work, remote in the EU or in Spain:
+Two kinds of work, remote, in the EU or in Israel:
 
 - **A CTO or Head of AI role.**
-- **Moving an engineering team to development with coding agents, turnkey:** the harness, the
-  methods, the pipelines and the training of the team.
+- **AI integration, turnkey:** moving an engineering team to development with coding agents, with the
+  harness, the methods, the pipelines and the training of the team.
 
 This year, as a consultant, I moved several companies to development with coding agents. Their teams
 had 3 to 8 developers. Every change passes an automatic chain of gates before production. Access is split
