@@ -16,8 +16,8 @@ Two kinds of work, remote in the EU or in Spain:
 This year, as a consultant, I moved several companies to development with coding agents. Their teams
 had 3 to 8 developers. Every change passes an automatic chain of gates before production. Access is split
 by levels, so every risky action still goes through a person. With this setup small fixes take
-minutes. I set it up on Claude Code and Codex, and the team can later use it from other agent tools
-too. Drama Buddy runs on the same setup: I wrote its new backend and app in about a week.
+minutes. It works with any coding agent, open source ones included, because the tools share common
+protocols such as MCP. Drama Buddy runs on the same setup: I wrote its new backend and app in about a week.
 
 Write to me on [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky).
 
@@ -101,11 +101,13 @@ Nothing leaves your machine unless you ask. A research tool, not medical advice.
 
 ## Before this
 
+More than ten years in IT, since my first freelance web projects in 2015.
 Independent consulting since 2025, about seven projects: moving teams to coding agents, DevOps on
 GCP, AWS and Hetzner, agent systems and self-hosted models.
 Tech Lead at Athena AI (London, Startups 100 UK 2024): I led the engineering team and took our own
 LLM products to market.
-Earlier I founded and ran a B2B equipment supply company and built its internal systems.
+Before that, from 2018 to 2022, I founded and ran a B2B equipment supply company and built its
+internal systems.
 
 <sub>Most of my production work is in private repositories, so the contribution graph shows more than
 the repository list.</sub>
