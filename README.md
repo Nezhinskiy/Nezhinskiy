@@ -1,58 +1,58 @@
 # Mikhail Nezhinsky
 
-**CTO at [Drama Buddy](https://dramabuddy.de). I design LLM agent systems for real users, and I build
-the tools I need to run many coding agents at the same time.**
+**CTO at [Drama Buddy](https://dramabuddy.de). I move engineering teams to development with coding
+agents, and I build the tools I need to run many agents at the same time.**
 
 Valencia, Spain · [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky)
+
+## What I'm looking for
+
+Two kinds of work, remote in the EU or in Spain:
+
+- **A CTO or Head of AI role.**
+- **Moving an engineering team to development with coding agents, turnkey:** the harness, the
+  methods, the pipelines and the training of the team.
+
+This year, as a consultant, I moved several companies to development with coding agents. Their teams
+had 3 to 8 developers. Every change passes an automatic chain of gates before production. Access is split
+by levels, so every risky action still goes through a person. With this setup small fixes take
+minutes. I set it up on Claude Code and Codex, and the team can later use it from other agent tools
+too. Drama Buddy runs on the same setup: I wrote its new backend and app in about a week.
+
+Write to me on [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky).
 
 ## Now
 
 **[Drama Buddy](https://dramabuddy.de)** · CTO
-A theatre guide for Berlin and Warsaw. Professional critics choose the performances. Our AI guide
-suggests only what they recommend, quotes the critic instead of writing its own review, and takes
-dates, prices and theatres from the catalogue, never from the model. I lead the engineering of the
+A theatre guide for Berlin and Warsaw. Professional critics choose the performances. Next is an AI
+guide that suggests only what they recommend, quotes the critic instead of writing its own review,
+and takes dates, prices and theatres from the catalogue, never from the model. I lead the engineering of the
 mobile app, the API and the site. We are in NVIDIA Inception and AWS Activate.
-
-## Agent systems
-
-**[ai-daybook](https://github.com/Nezhinskiy/ai-daybook-showcase)** · Python · Temporal · [live demo](https://ai-daybook.cc/app/demo.html)
-A life-logging assistant that ran in production on eleven LLM agents and Temporal. One message like
-"run 5k, omelette, remind me about the dentist" becomes four typed database writes. The model makes
-one decision per request, and plain code decides in advance what it may touch. An LLM even writes SQL
-against production, behind an AST validator, a read-only role and row-level security. Quality is held
-by 566 eval cases with 68 deterministic evaluators and no judge model. 620 merged PRs in 163 days.
-The code is private. The case study shows the design with evidence.
-
-**[LiveBridge](https://github.com/getLiveBridge/LiveBridge)** · Swift · TypeScript · [getlivebridge.com](https://getlivebridge.com)
-Talk to an open Claude Code session by voice. GPT-Live talks with you, answers what it can from the
-conversation, and gives the real work to Claude Code as a short brief. You can cut in while it
-speaks. After 20 seconds of quiet the line closes, and it opens again when you speak. A macOS menu
-bar app plus a small Claude Code mod, no API key.
-`brew install --cask getlivebridge/tap/livebridge`
-
-**[genokeeper](https://github.com/genokeeper/genokeeper)** · Python · Docker · [HG002 demo](https://genokeeper.github.io/genokeeper/)
-Analyses your own whole genome on your own Mac, from raw reads to graded results with DeepVariant.
-Each genotype call shows how often this kind of call is wrong, measured on Genome in a Bottle
-reference samples, and each finding shows how strong its evidence is (ClinVar, ClinGen, CPIC).
-`genokeeper refresh` grades your calls again on new database releases and shows what changed.
-Nothing leaves your machine unless you ask. A research tool, not medical advice.
 
 ## Tools for many coding agents
 
-I often run ten or more agent sessions in parallel on one or two Macs. Each tool below started from
-a real problem with that.
+I often run ten or more agent sessions in parallel on a few machines. Each tool below started from
+a real problem with that, and each one is open source.
+
+**[snagbook](https://github.com/SnagBook/snagbook)** · Python · agent skills · new
+Somewhere for your coding agent to put the findings it should not fix right now. Bugs and tech debt
+live as plain Markdown files in your repository: the agent files what a review finds instead of
+growing the pull request, and proposes the open entries when it plans the next change. On my own
+ledgers, 0 of 344 fixed bugs came back, and agents went back to old entries 453 times in a month.
 
 **[coreslot](https://github.com/core-slot/coreslot)** · Go · `brew install core-slot/tap/coreslot`
 A memory guard for the heavy commands (tests, builds, type checks) that agents start at the same
-time. A command starts when the machine has the memory it needed on its earlier runs, otherwise it
-waits in a queue. If the machine is really in danger, the newest commands stop and restart later.
-No daemon and no root. A signed [menu bar app](https://github.com/core-slot/coreslot-menubar) shows
-what runs, what waits and why.
+time. A command starts when the machine has the memory for it, otherwise it waits in one queue. If
+the machine is really in danger, the newest commands stop and restart later. No daemon and no root.
+On a 16 GB Mac, 16 agents started real checks 2 seconds apart. Without coreslot 43 failed, with it
+none, not counting six timing tests it cannot help with
+([measured](https://github.com/core-slot/coreslot#measured) on 0.15.1, one machine). A signed [menu bar app](https://github.com/core-slot/coreslot-menubar) shows what runs, what waits and
+why.
 
 **[drybag](https://github.com/dry-bag/drybag)** · Python · [PyPI](https://pypi.org/project/drybag/)
 Keeps your hooks, skills, rules and notes for coding agents in a private repository of your own and
 brings them into every session. The project itself tracks none of it. Notes sync between machines,
-with a secret scan before every push. One plugin for Claude Code and Codex, no runtime dependencies.
+with a secret scan before every push. A Claude Code plugin, no runtime dependencies.
 
 **[local-ci-pool](https://github.com/Nezhinskiy/local-ci-pool)** · Go · Docker
 GitHub Actions for private repositories run on the Macs you already own, each job in a throwaway
@@ -63,9 +63,32 @@ When your agent asks a question you cannot answer, type `/reask`. The question c
 someone who just walked in, with the pros and cons of every option and a recommendation. Works in
 Claude Code, Codex, Cursor and Gemini CLI.
 
+**[LiveBridge](https://github.com/getLiveBridge/LiveBridge)** · Swift · TypeScript · [getlivebridge.com](https://getlivebridge.com)
+Talk to an open Claude Code session by voice. GPT-Live talks with you, answers what it can from the
+conversation, and gives the real work to Claude Code as a short brief. You can cut in while it
+speaks. After 20 seconds of quiet the line closes, and it opens again when you speak. A macOS menu
+bar app plus a small Claude Code mod, no API key.
+`brew install --cask getlivebridge/tap/livebridge`
+
 **[figma-console-shared](https://github.com/Nezhinskiy/figma-console-shared)** · Node.js
 One figma-console-mcp process shared by any number of agent sessions, so the eleventh session still
 gets its Figma tools.
+
+## Other projects
+
+**[ai-daybook](https://github.com/Nezhinskiy/ai-daybook-showcase)** · Python · Temporal · [live demo](https://ai-daybook.cc/app/demo.html)
+My personal project, where I tried agent patterns such as splitting the work between agents. Eleven
+LLM agents on Temporal turn one message like "run 5k, omelette, remind me about the dentist" into four
+typed database writes. The model makes one decision per request, and plain code decides in advance
+what it may touch. An LLM even writes SQL against production, behind an AST validator, a read-only
+role and row-level security. Quality is held by 566 eval cases with 68 deterministic evaluators and
+no judge model. 620 merged PRs in 163 days. The code is private. The case study shows the design.
+
+**[genokeeper](https://github.com/genokeeper/genokeeper)** · Python · Docker · [HG002 demo](https://genokeeper.github.io/genokeeper/)
+Analyses your own whole genome on your own Mac, from raw reads to graded results with DeepVariant.
+Each genotype call shows how often this kind of call is wrong, measured on Genome in a Bottle
+reference samples, and each finding shows how strong its evidence is (ClinVar, ClinGen, CPIC).
+Nothing leaves your machine unless you ask. A research tool, not medical advice.
 
 ## How I work
 
@@ -78,8 +101,10 @@ gets its Figma tools.
 
 ## Before this
 
-Independent consulting: audits of how teams develop with coding agents, and design of agent systems.
-Tech Lead at Athena AI (London, Startups 100 UK 2024): LLM products from MVP to production.
+Independent consulting since 2025, about seven projects: moving teams to coding agents, DevOps on
+GCP, AWS and Hetzner, agent systems and self-hosted models.
+Tech Lead at Athena AI (London, Startups 100 UK 2024): I led the engineering team and took our own
+LLM products to market.
 Earlier I founded and ran a B2B equipment supply company and built its internal systems.
 
 <sub>Most of my production work is in private repositories, so the contribution graph shows more than
