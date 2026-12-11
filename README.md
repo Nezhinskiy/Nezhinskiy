@@ -59,16 +59,17 @@ GitHub Actions for private repositories run on the Macs and Linux machines you a
 Windows through WSL2. Each job runs in a throwaway container. When no machine is awake, a fallback you
 choose sends the job to GitHub's runners, makes it wait or skips it. No token is stored in the repository.
 
-**[reask](https://github.com/Nezhinskiy/reask)** · agent skill · [PyPI](https://pypi.org/project/reask/)
+**[reask](https://github.com/Nezhinskiy/reask)** · [Agent Skill](https://agentskills.io) · 1.0 · [PyPI](https://pypi.org/project/reask/)
 When your agent asks a question you cannot answer, type `/reask`. The question comes back written for
-someone who just walked in, with the pros and cons of every option and a recommendation. Works in
-Claude Code, Codex, Cursor and Gemini CLI.
+someone who just walked in: the context you lost, the pros and cons of every option, and a
+recommendation that says how sure it is. One `SKILL.md` file for any agent that loads Agent Skills,
+such as Claude Code, Codex, Cursor or Gemini CLI. `npx skills add Nezhinskiy/reask`
 
-**[LiveBridge](https://github.com/getLiveBridge/LiveBridge)** · Swift · TypeScript · [getlivebridge.com](https://getlivebridge.com)
-Talk to an open Claude Code session by voice. GPT-Live talks with you, answers what it can from the
-conversation, and gives the real work to Claude Code as a short brief. You can cut in while it
-speaks. After 20 seconds of quiet the line closes, and it opens again when you speak. A macOS menu
-bar app plus a small Claude Code mod, no API key.
+**[LiveBridge](https://github.com/getLiveBridge/LiveBridge)** · Swift · TypeScript · 1.0 · [getlivebridge.com](https://getlivebridge.com)
+A free macOS menu bar app for talking to Claude Code by voice. GPT-Live holds the conversation on your
+ChatGPT plan, answers what it can, and gives the real work to your open Claude Code session as a short
+brief. You can cut in while it speaks. After a quiet pause the line closes, and it opens again when
+you speak. A small Claude Code mod carries the briefs. No API key, no telemetry.
 `brew install --cask getlivebridge/tap/livebridge`
 
 **[figma-console-shared](https://github.com/Nezhinskiy/figma-console-shared)** · Node.js
@@ -86,10 +87,12 @@ role and row-level security. Quality is held by 566 eval cases with 68 determini
 no judge model. 620 merged PRs in 163 days. The code is private. The case study shows the design.
 
 **[genokeeper](https://github.com/genokeeper/genokeeper)** · Python · Docker · [HG002 demo](https://genokeeper.github.io/genokeeper/)
-Analyses your own whole genome on your own Mac, from raw reads to graded results with DeepVariant.
-Each genotype call shows how often this kind of call is wrong, measured on Genome in a Bottle
-reference samples, and each finding shows how strong its evidence is (ClinVar, ClinGen, CPIC).
-Nothing leaves your machine unless you ask. A research tool, not medical advice.
+Analyses your own whole genome on your own Mac, from raw 30x reads to results with DeepVariant:
+ClinVar findings, carrier status, drug response, polygenic scores, haplogroups, repeat expansions and
+copy-number changes. Each genotype call shows how often this kind of call is wrong, measured on Genome
+in a Bottle reference samples. `genokeeper refresh` grades your calls again on the newest ClinVar,
+ClinGen, CPIC and GWAS Catalog releases. Nothing leaves your machine unless you ask. Research and
+educational use only, not a medical device.
 
 ## How I work
 
