@@ -54,9 +54,10 @@ Keeps your hooks, skills, rules and notes for coding agents in a private reposit
 brings them into every session. The project itself tracks none of it. Notes sync between machines,
 with a secret scan before every push. A Claude Code plugin, no runtime dependencies.
 
-**[local-ci-pool](https://github.com/Nezhinskiy/local-ci-pool)** · Go · Docker
-GitHub Actions for private repositories run on the Macs you already own, each job in a throwaway
-container. When no Mac is awake, GitHub's runners take the job. No token is stored in the repository.
+**[shuntman](https://github.com/shuntman/shuntman)** · Go · Docker
+GitHub Actions for private repositories run on the Macs and Linux machines you already own, and on
+Windows through WSL2. Each job runs in a throwaway container. When no machine is awake, a fallback you
+choose sends the job to GitHub's runners, makes it wait or skips it. No token is stored in the repository.
 
 **[reask](https://github.com/Nezhinskiy/reask)** · agent skill · [PyPI](https://pypi.org/project/reask/)
 When your agent asks a question you cannot answer, type `/reask`. The question comes back written for
