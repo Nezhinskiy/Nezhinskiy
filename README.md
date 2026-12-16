@@ -34,20 +34,24 @@ mobile app, the API and the site. We are in NVIDIA Inception and AWS Activate.
 I often run ten or more agent sessions in parallel on a few machines. Each tool below started from
 a real problem with that, and each one is open source.
 
+**[Robosled](https://github.com/robosled/robosled)** · Rust · 1.0 · `brew install robosled/tap/robosled`
+A memory-aware queue for the tests, builds and type checks that agents start at the same time, on
+macOS and Linux. It learns from earlier runs how much memory each command needs and starts it when the
+machine has that much; otherwise the command waits in one queue and says why. For the commands you allow,
+a waiting run can also go to your other machines over your own `ssh`. No daemon, no server, no telemetry. On a 16 GiB Mac,
+16 agents started real checks 2 seconds apart: 30 failed without Robosled and none with it,
+not counting six timing tests it cannot help with, and the
+sets finished more than twice as fast at the median, faster in 10 of 10 pairs. In WSL2 the kernel's
+out-of-memory killer struck 15 times without it and never with it
+([measured](https://github.com/robosled/robosled/blob/main/docs/measured.md)). A signed
+[menu bar app](https://github.com/robosled/robosled-menubar) shows what runs on each machine, what
+waits and why. Until 1.0 it was called coreslot.
+
 **[snagbook](https://github.com/SnagBook/snagbook)** · Python · agent skills · new
 Somewhere for your coding agent to put the findings it should not fix right now. Bugs and tech debt
 live as plain Markdown files in your repository: the agent files what a review finds instead of
 growing the pull request, and proposes the open entries when it plans the next change. On my own
 ledgers, 0 of 344 fixed bugs came back, and agents went back to old entries 453 times in a month.
-
-**[coreslot](https://github.com/core-slot/coreslot)** · Go · `brew install core-slot/tap/coreslot`
-A memory guard for the heavy commands (tests, builds, type checks) that agents start at the same
-time. A command starts when the machine has the memory for it, otherwise it waits in one queue. If
-the machine is really in danger, the newest commands stop and restart later. No daemon and no root.
-On a 16 GB Mac, 16 agents started real checks 2 seconds apart. Without coreslot 43 failed, with it
-none, not counting six timing tests it cannot help with
-([measured](https://github.com/core-slot/coreslot#measured) on 0.15.1, one machine). A signed [menu bar app](https://github.com/core-slot/coreslot-menubar) shows what runs, what waits and
-why.
 
 **[drybag](https://github.com/dry-bag/drybag)** · Python · [PyPI](https://pypi.org/project/drybag/)
 Keeps your hooks, skills, rules and notes for coding agents in a private repository of your own and
