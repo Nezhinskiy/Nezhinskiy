@@ -3,7 +3,7 @@
 **CTO at [Drama Buddy](https://dramabuddy.de). I move engineering teams to development with AI coding
 agents, and I build the tools I need to run many agents at the same time.**
 
-Valencia, Spain · Open to Remote · EU · Israel · [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky)
+Valencia, Spain · Open to Remote · EU · Israel · [LinkedIn](https://www.linkedin.com/in/mikhail-nezhinsky) · [![Sponsor my open source](https://img.shields.io/badge/Sponsor-my_open_source-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Nezhinskiy)
 
 ## What I'm looking for
 
