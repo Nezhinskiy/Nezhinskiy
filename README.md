@@ -82,6 +82,15 @@ gets its Figma tools.
 
 ## Other projects
 
+**[Outside Truth](https://github.com/outside-truth/outside-truth)** · Python · 0.0.1 · early prototype
+When one coding agent writes both the code and its tests, passing tests show only that the two agree.
+Outside Truth checks a data or analysis pipeline against reference answers that neither its author nor
+a coding agent wrote. It shows how often the pipeline is wrong. I've applied to the
+[Research Software Catalyst Fund](https://researchsoftwarecatalyst.fund/) for a grant to develop it.
+I'm still waiting for a decision. Separately, I look for wrong formulas and reference values in open
+source software and send corrections. Maintainers have merged more than 100 of them,
+including in [CP2K](https://github.com/cp2k/cp2k/pull/7506) and [OpenMM](https://github.com/openmm/openmm/pull/5692).
+
 **[ai-daybook](https://github.com/Nezhinskiy/ai-daybook-showcase)** · Python · Temporal · [live demo](https://ai-daybook.cc/app/demo.html)
 My personal project, where I tried agent patterns such as splitting the work between agents. Eleven
 LLM agents on Temporal turn one message like "run 5k, omelette, remind me about the dentist" into four
